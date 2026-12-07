@@ -20,7 +20,7 @@ defined( 'ABSPATH' ) || exit;
 require_once( __DIR__ . '/vendor/autoload.php' );
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 // Include files.
 require_once __DIR__ . '/inc/ajax.php';
@@ -43,7 +43,7 @@ add_action( 'plugins_loaded', __NAMESPACE__ . '\updater' );
  */
 function updater() {
 	// Bail if plugin updater is not loaded.
-	if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+	if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 		return;
 	}
 
