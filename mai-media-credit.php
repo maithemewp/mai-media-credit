@@ -4,6 +4,7 @@
  * Description:       Adds a media credit field to the Image block to store the attribution text as attachment metadata.
  * Version:           0.2.4
  * Requires at least: 6.7
+ * Tested up to:      7.2
  * Requires PHP:      8.2
  * Author:            BizBudding
  * License:           GPL-2.0-or-later
