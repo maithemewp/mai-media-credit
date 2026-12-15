@@ -20,7 +20,6 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-media-credit` prints only the plugin name, apart from the npm advisories above.
 - `composer install && composer stan` reports no errors.
 - No automated tests. By hand: insert an Image block, open the block sidebar's Settings tab, type a Media Credit, save and reload (no invalid-block warning). The front end shows `<span class="media-credit">Credit: ...</span>` inside the figure.
 
