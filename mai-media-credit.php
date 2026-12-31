@@ -2,8 +2,9 @@
 /**
  * Plugin Name:       Mai Media Credit
  * Description:       Adds a media credit field to the Image block to store the attribution text as attachment metadata.
- * Version:           0.2.4
+ * Version:           0.2.5
  * Requires at least: 6.7
+ * Tested up to:      7.2
  * Requires PHP:      8.2
  * Author:            BizBudding
  * License:           GPL-2.0-or-later
@@ -16,11 +17,21 @@ namespace Mai\MediaCredit;
 // Exit if accessed directly.
 defined( 'ABSPATH' ) || exit;
 
-// Autoload vendor.
-require_once( __DIR__ . '/vendor/autoload.php' );
-
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
+
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.2',
+		'Mai Media Credit'
+	)
+) {
+	return;
+}
+
+// Autoload vendor.
+require_once( __DIR__ . '/vendor/autoload.php' );
 
 // Include files.
 require_once __DIR__ . '/inc/ajax.php';
