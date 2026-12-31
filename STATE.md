@@ -1,22 +1,20 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-31 by Claude (Opus 5.6)
 
 ## Now
 
-0.2.3 is released (PUC 6.0). `develop` carries the fleet "current and consistent" pass, unreleased:
+0.2.5 is released. It adds the shared PHP guard (`php-guard.php`), which turns the plugin off with a notice on PHP older than 8.2.
 
-- @wordpress/scripts 37, `build/` rebuilt. `editor.js` and the CSS came out byte-identical; only `editor.asset.php` changed format.
-- PHPStan at level 5 with a day-one baseline (1 error).
-- `config.platform.php` pinned to `Requires PHP` 8.2.
-- Fleet `.distignore` and `.gitattributes` (source: mai-accordion), `mai-sites.json` gitignored.
+- @wordpress/scripts 38. The rebuilt `build/` is identical to the one from 37.
+- PHPStan at level 5 with a baseline (1 error).
 
 ## Next
 
-- Patch release with this pass, when Mike approves it.
+Nothing planned.
 
 ## Blocked / waiting on
 
-- 10 dev-only npm advisories come pinned inside @wordpress/scripts 37.3.0 (markdownlint-cli, npm-packlist). No fix short of a wp-scripts release. `npm audit --omit=dev` is clean.
+- 15 dev-only npm advisories come in through @wordpress/scripts 38.0.1. `npm audit fix` cannot clear them without `--force`. `npm audit --omit=dev` is clean.
 
 ## Verify
 
